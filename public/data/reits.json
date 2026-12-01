@@ -2,32 +2,32 @@
   {
     "ticker": "AGNC",
     "name": "AGNC Investment Corp.",
-    "price": 8.36,
-    "yield": 17.39,
+    "price": 8.01,
+    "yield": 17.98,
     "sector": "Real Estate",
     "category": ""
   },
   {
     "ticker": "NLY",
     "name": "Annaly Capital Management, Inc.",
-    "price": 17.85,
-    "yield": 16.8,
+    "price": 17.56,
+    "yield": 17.08,
     "sector": "Real Estate",
     "category": ""
   },
   {
     "ticker": "ARR",
     "name": "ARMOUR Residential REIT, Inc.",
-    "price": 11.87,
-    "yield": 24.12,
+    "price": 11.58,
+    "yield": 24.87,
     "sector": "Real Estate",
     "category": ""
   },
   {
     "ticker": "ORC",
     "name": "Orchid Island Capital, Inc.",
-    "price": 4.91,
-    "yield": 24.59,
+    "price": 4.78,
+    "yield": 25.1,
     "sector": "Real Estate",
     "category": ""
   },
