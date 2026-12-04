@@ -2,104 +2,104 @@
   {
     "ticker": "JEPI",
     "name": "JPMorgan Equity Premium Income ETF",
-    "price": 57.09,
-    "yield": 7.93,
+    "price": 57.14,
+    "yield": 8.03,
     "sector": "",
     "category": "Derivative Income"
   },
   {
     "ticker": "QYLD",
     "name": "Global X NASDAQ 100 Covered Call ETF",
-    "price": 16.72,
-    "yield": 5.97,
+    "price": 16.74,
+    "yield": 6.33,
     "sector": "",
     "category": "Derivative Income"
   },
   {
     "ticker": "XYLD",
     "name": "Global X S&P 500 Covered Call ETF",
-    "price": 39.13,
-    "yield": 6.28,
+    "price": 39.14,
+    "yield": 6.56,
     "sector": "",
     "category": "Derivative Income"
   },
   {
     "ticker": "DIVO",
     "name": "Amplify CWP Enhanced Dividend Income ETF",
-    "price": 45.91,
-    "yield": 1.95,
+    "price": 45.92,
+    "yield": 2.35,
     "sector": "",
     "category": "Derivative Income"
   },
   {
     "ticker": "SPYD",
     "name": "State Street SPDR Portfolio S&P 500 High Dividend ETF",
-    "price": 49.38,
-    "yield": 4.2,
+    "price": 49.42,
+    "yield": 4.16,
     "sector": "",
     "category": "Mid-Cap Value"
   },
   {
     "ticker": "SDIV",
     "name": "Global X SuperDividend ETF",
-    "price": 20.77,
-    "yield": 9.8,
+    "price": 20.79,
+    "yield": 10.52,
     "sector": "",
     "category": "Global Small/Mid Stock"
   },
   {
     "ticker": "PGX",
     "name": "Invesco Preferred ETF",
-    "price": 9.8,
-    "yield": 6.96,
+    "price": 9.81,
+    "yield": 7.01,
     "sector": "",
     "category": "Preferred Stock"
   },
   {
     "ticker": "SPHD",
     "name": "Invesco S&P 500 High Dividend Low Volatility ETF",
-    "price": 52.11,
-    "yield": 4.78,
+    "price": 52.14,
+    "yield": 4.75,
     "sector": "",
     "category": "Large Value"
   },
   {
     "ticker": "DRIP",
     "name": "Direxion Daily S&P Oil & Gas Exp. & Prod. Bear 2X Shares",
-    "price": 39.35,
-    "yield": 3.32,
+    "price": 39.4,
+    "yield": 2.43,
     "sector": "",
     "category": "Trading--Inverse Equity"
   },
   {
     "ticker": "REM",
     "name": "iShares Mortgage Real Estate Capped ETF",
-    "price": 16.11,
-    "yield": 11.53,
+    "price": 16.09,
+    "yield": 12.21,
     "sector": "",
     "category": "Real Estate"
   },
   {
     "ticker": "MORT",
     "name": "VanEck Mortgage REIT Income ETF",
-    "price": 7.16,
-    "yield": 18.7,
+    "price": 7.17,
+    "yield": 19.82,
     "sector": "",
     "category": "Real Estate"
   },
   {
     "ticker": "IWM",
     "name": "iShares Russell 2000 ETF",
-    "price": 276.36,
-    "yield": 98.0,
+    "price": 276.71,
+    "yield": 100.0,
     "sector": "",
     "category": "Small Blend"
   },
   {
     "ticker": "EWZ",
     "name": "iShares MSCI Brazil ETF",
-    "price": 31.39,
-    "yield": 4.51,
+    "price": 31.36,
+    "yield": 4.39,
     "sector": "",
     "category": "Focused Region"
   },
