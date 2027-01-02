@@ -1,7 +1,7 @@
 {
-  "lastUpdate": "2027-01-01T01:48:50.408701",
+  "lastUpdate": "2027-01-02T01:50:40.022227",
   "autoUpdateEnabled": true,
-  "nextScheduledUpdate": "2027-01-01T21:00:00",
+  "nextScheduledUpdate": "2027-01-04T21:00:00",
   "schedule": {
     "days": "Monday-Friday",
     "time": "9:00 PM UTC",
